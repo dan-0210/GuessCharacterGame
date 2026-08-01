@@ -1,0 +1,11 @@
+E:\GuessCharacterGame\Shared\bin\Debug\net10.0\Shared.deps.json
+E:\GuessCharacterGame\Shared\bin\Debug\net10.0\Shared.dll
+E:\GuessCharacterGame\Shared\bin\Debug\net10.0\Shared.pdb
+E:\GuessCharacterGame\Shared\obj\Debug\net10.0\Shared.GeneratedMSBuildEditorConfig.editorconfig
+E:\GuessCharacterGame\Shared\obj\Debug\net10.0\Shared.AssemblyInfoInputs.cache
+E:\GuessCharacterGame\Shared\obj\Debug\net10.0\Shared.AssemblyInfo.cs
+E:\GuessCharacterGame\Shared\obj\Debug\net10.0\Shared.csproj.CoreCompileInputs.cache
+E:\GuessCharacterGame\Shared\obj\Debug\net10.0\Shared.dll
+E:\GuessCharacterGame\Shared\obj\Debug\net10.0\refint\Shared.dll
+E:\GuessCharacterGame\Shared\obj\Debug\net10.0\Shared.pdb
+E:\GuessCharacterGame\Shared\obj\Debug\net10.0\ref\Shared.dll
